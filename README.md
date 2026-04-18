@@ -155,13 +155,13 @@ lib/
 1. Clone the repository
 
 
-git clone <your-repo-link>
+git clone https://github.com/mohdfaisal77/dummy.git
 
 
 2. Navigate to project directory
 
 
-cd your-project-name
+cd dummy/
 
 
 3. Install dependencies
